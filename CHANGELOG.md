@@ -2,8 +2,9 @@
 
 ## [Unreleased] - 09-Dec-26
 
-- The mouse pointer is now hidden while the eating or drinking bar runs. Vanilla leaves it on screen during progress bars, and it stands out once a meal takes longer.
-- The pointer still shows when the pause menu or any other menu is open, and if you've turned on the game's option to replace click and hold with a click, since you need it to cancel.
+- The mouse pointer is now hidden while the eating or drinking bar runs. Vanilla leaves it on screen during progress bars, and it stands out once a meal takes longer. This includes the CLICK/PRESS interaction type under OPTIONS > ACCESSIBILITY, where vanilla always shows it. You cancel with ESC or the gamepad button, so the pointer isn't needed.
+- The pointer still shows when the game is paused or any other menu is open.
+- The log now notes when the pointer gets hidden or why it didn't, with lines starting with "Cursor:".
 - Fixed drinking water not taking longer. The game's DRINK action tells the drinking code to use the whole supply, and the mod read that as nothing to drink, so it left the time alone. Drinks like tea and coffee were fine.
 
 ## [1.0.0] - 09-Dec-26
