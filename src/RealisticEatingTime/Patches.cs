@@ -78,8 +78,11 @@ namespace RealisticEatingTime
                 if (thirst == null || thirst.m_ThirstQuenchedPerLiter <= 0f)
                     return;
 
-                // what the game lets you drink: what's there, up to what would quench your thirst
-                float available = Mathf.Min(volumeAvailable.ToQuantity(1f), ws.m_VolumeInLiters.ToQuantity(1f));
+                // what the game lets you drink: what's there, up to what would quench your thirst.
+                // The inventory DRINK action passes -1 L (UseWaterFromGeneralSupply), which means "use the whole supply".
+                float inSupply = ws.m_VolumeInLiters.ToQuantity(1f);
+                float offered = volumeAvailable.ToQuantity(1f);
+                float available = offered < 0f ? inSupply : Mathf.Min(offered, inSupply);
                 float liters = Mathf.Min(available, thirst.m_CurrentThirst / thirst.m_ThirstQuenchedPerLiter);
                 if (liters <= 0f)
                     return;
