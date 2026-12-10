@@ -52,7 +52,10 @@ namespace RealisticEatingTime
                 gi.m_FoodItem.m_TimeToEatSeconds = __state;
             // only when a meal actually started
             if (__result)
+            {
+                MealCursor.Begin();
                 try { MealLog.FoodStarted(gi); } catch { }
+            }
             else
                 MealLog.ClearFood();
         }
@@ -99,7 +102,10 @@ namespace RealisticEatingTime
             if (__state >= 0f && ws != null)
                 ws.m_TimeToDrinkSeconds = __state;
             if (__result)
+            {
+                MealCursor.Begin();
                 try { MealLog.WaterStarted(__instance); } catch { }
+            }
             else
                 MealLog.ClearWater();
         }
@@ -111,6 +117,7 @@ namespace RealisticEatingTime
     {
         private static void Prefix(bool playerCancel, float progress)
         {
+            MealCursor.End();
             try { MealLog.FoodEnded(playerCancel, progress); } catch { }
         }
     }
@@ -120,6 +127,7 @@ namespace RealisticEatingTime
     {
         private static void Prefix(bool playerCancel, float progress)
         {
+            MealCursor.End();
             try { MealLog.WaterEnded(playerCancel, progress); } catch { }
         }
     }
