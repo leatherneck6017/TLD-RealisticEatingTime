@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased] - 09-Dec-26
+## [1.0.1] - 09-Dec-26
 
 - The mouse pointer is now hidden while the eating or drinking bar runs. Vanilla leaves it on screen during progress bars, and it stands out once a meal takes longer. This includes the CLICK/PRESS interaction type under OPTIONS > ACCESSIBILITY, where vanilla always shows it. You cancel with ESC or the gamepad button, so the pointer isn't needed.
 - The pointer still shows when the game is paused or any other menu is open.
