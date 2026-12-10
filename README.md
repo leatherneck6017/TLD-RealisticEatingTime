@@ -3,6 +3,8 @@
 [![Total Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-RealisticEatingTime/total.svg?label=total%20downloads)](https://github.com/leatherneck6017/TLD-RealisticEatingTime/releases)
 [![Latest Downloads](https://img.shields.io/github/downloads/leatherneck6017/TLD-RealisticEatingTime/latest/total.svg?label=latest%20downloads)](https://github.com/leatherneck6017/TLD-RealisticEatingTime/releases/latest)
 
+<img width="960" height="540" alt="Realistic Eating Time" src="imgs/RealisticEatingTime-thumbnail.jpg" />
+
 In vanilla you can put away a kilogram of moose meat in under a minute. Realistic Eating Time makes the time it takes to eat and drink follow how much you're actually putting away. A light snack is still quick, but a whole steak takes a while.
 
 ## Features
