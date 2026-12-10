@@ -58,7 +58,7 @@ namespace RealisticEatingTime
         }
     }
 
-    // Same idea for water from a bottle, a stove pot or a stream
+    // Same idea for drinking water
     [HarmonyPatch(typeof(PlayerManager), "DrinkFromWaterSupply")]
     internal static class DrinkPatch
     {
